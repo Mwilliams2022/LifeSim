@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/LifeSim.Core/LifeSim.Core.csproj" />
+    <Project Path="src/LifeSim.Web/LifeSim.Web.csproj" />
+  </Folder>
+</Solution>
